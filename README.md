@@ -1,4 +1,4 @@
-NGCorector 0.4.2
+NGCorector 0.4.5
 
 При написании программы использовались следующие сторонние библиотеки https://sourceforge.net/projects/pxlib/files/pxlib/0.6.8/
 

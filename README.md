@@ -8,7 +8,7 @@ NGCorector 0.4.9
 
 Некоторые функции были вдохновлены редактором WellCorrection
 
-<img width="1682" height="683" alt="1111" src="https://github.com/user-attachments/assets/854f252a-ad54-4ba6-ac1c-0538feca6f5a" />
+<img width="1805" height="629" alt="1111" src="https://github.com/user-attachments/assets/783874f2-3f8e-4039-a505-45342944254c" />
 
 Программа умеет получать названия из Sensors.DB лежащей в папке с ней.
 

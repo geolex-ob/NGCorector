@@ -1,9 +1,13 @@
-NGCorector 0.4.6
+NGCorector 0.4.7
+
+Кроссплатформенный редактор под Windows и Linux
 
 При написании программы использовались следующие сторонние библиотеки https://sourceforge.net/projects/pxlib/files/pxlib/0.6.8/
 
 Программа для редактирования временных файлов Разрез-2
 для запуска нужны библиотеки от QT5
+
+Некоторые функции были вдохновлены редактором WellCorrection
 
 <img width="1093" height="655" alt="www" src="https://github.com/user-attachments/assets/c33c0ede-93ff-4fff-a2a7-34de8d58632a" />
 
